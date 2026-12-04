@@ -20,7 +20,7 @@ the page uses ES modules and a Web Worker, and **browsers block those on `file:/
 ### Option A: VS Code Live Server (easiest)
 
 1. Open VS Code → **File → Open Folder…** → choose the `Rubik's Cube Solver` folder.
-2. Open the **Extensions** panel (`Ctrl+Shift+X`), search for **Live Server** (by Ritwick Dey), and click **Install**.
+2. Open the **Extensions** panel (`Ctrl+Shift+X`), search for **Live Server** and click **Install**.
 3. In the Explorer, right-click `index.html` → **Open with Live Server**.
 4. Your browser opens at something like `http://127.0.0.1:5500/index.html`. Done.
 
